@@ -1,0 +1,62 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@plugin "@iconify/tailwind4";
+
+@theme {
+  --color-biscay: #1e3a76;
+  --color-kashmir-blue: #506f9b;
+  --color-bali-hai: #7d9cb5;
+  --color-pigeon-post: #a5c1d5;
+  --color-botticelli : #d8e6ee;
+}
+
+@font-face {
+  font-family: Quicksand;
+  src: url('/fonts/Quicksand-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html {
+    font-family: Quicksand, sans-serif;
+    @apply
+    text-slate-300
+    bg-slate-800
+}
+
+.section {
+  @apply
+  flex flex-col bg-black/12.5 overflow-hidden rounded-md border-1 border-black/25
+}
+
+.section-header {
+  @apply
+  tracking-wide bg-black/12.5 font-bold mb-0 px-4 py-3 text-2xl w-fit rounded-br-md relative border-b-1 border-r-1 border-black/25
+}
+
+.section-body {
+  @apply
+  mx-6 my-5.5 text-lg
+}
+
+.section-header::before {
+  @apply
+  absolute top-0 h-full content-[""]
+}
+
+a {
+  @apply
+  hover:underline underline-offset-6
+}
+
+[class^="icon"] {
+  @apply
+  my-auto
+}
+
+.chip {
+  @apply
+  rounded-sm bg-slate-500/15 px-3 py-1
+}
