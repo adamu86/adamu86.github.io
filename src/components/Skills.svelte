@@ -13,6 +13,9 @@
             <p>
                 Cały czas poszerzam też swoją wiedzę z zakresu JavaScriptu, TypeScriptu i CSS-a.
             </p>
+            <p>
+                Wyrażam chęć do rozwijania się w zakresie technologii Microsoft (C#, .NET, Entity Framework) lub innych jeśli zajdzie taka potrzeba.
+            </p>
         </div>
         <div class="flex flex-wrap justify-center gap-4 mx-auto [&>span]:w-10 [&>span]:h-10">
             <span class="icon-[skill-icons--vuejs-light]"></span>

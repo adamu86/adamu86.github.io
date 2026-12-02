@@ -3,13 +3,13 @@
         {
             degree: 'Informatyka, studia magisterskie',
             school: 'Politechnika Białostocka',
-            years: '2025 – 2026',
+            years: '02.2025 – 10.2026',
             note: 'Praca: System rekomendacji utworów muzycznych generujący wyniki w postaci playlist'
         },
         {
             degree: 'Informatyka, studia inżynierskie',
             school: 'Politechnika Białostocka',
-            years: '2021 – 2025',
+            years: '10.2021 – 02.2025',
             note: 'Praca: Gra logiczna w aplikacji internetowej opartej o framework JavaScript'
         }
     ];

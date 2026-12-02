@@ -7,25 +7,24 @@
   import Skills from "../components/Skills.svelte";
 </script>
 
-<main class="min-w-100 max-w-210 mx-auto p-4 grid gap-6">
+<main class="min-w-100 max-w-210 mx-auto p-6 grid gap-6">
     <nav class="grid place-items-center gap-4">
-        <img src="https://avatars.githubusercontent.com/u/103129308?v=4" alt="Zdjęcie" class="w-56 h-56 rounded-full shadow-xl">
+        <img src="images/profile.png" alt="Zdjęcie" class="w-56 h-56 rounded-full shadow-xl brightness-80 contrast-120" />
         <div class="w-fit">
             <h1 class="text-3xl text-center font-bold">
                 Adam Grzeszczuk
             </h1>
-
-            <h2 class="text-right italic px-1 font-extrabold bg-gradient-to-r from-blue-400 via-cyan-500 to-indigo-400 text-transparent bg-clip-text">
+            <!-- <h2 class="text-right italic px-1 font-extrabold bg-gradient-to-r from-blue-400 via-cyan-500 to-indigo-400 text-transparent bg-clip-text">
                 FRONTEND DEVELOPER
-            </h2>
+            </h2> -->
         </div>
     </nav>    
     <ul class="grid gap-6">
         <Projects/>
-        <Skills/>
         <Experience/>
-        <AboutMe/>
+        <Skills/>
         <Education/>
+        <AboutMe/>
         <Contact/>
     </ul>
 </main>

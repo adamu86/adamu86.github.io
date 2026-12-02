@@ -1,14 +1,14 @@
 <script>
     const education = [
         {
-            date: '08.2024',
-            role: 'Praktykant',
-            company: 'D-TECH sp. z o.o.',
+            date: '05.2026',
+            role: 'Praktyki zawodowe',
+            company: 'D-TECH sp. z o.o., Białystok',
         },
         {
-            date: '05.2025',
-            role: 'Praktykant',
-            company: 'D-TECH sp. z o.o.',
+            date: '08.2024',
+            role: 'Praktyki zawodowe',
+            company: 'D-TECH sp. z o.o., Białystok',
         }
     ];
 </script>
