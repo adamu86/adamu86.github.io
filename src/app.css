@@ -95,3 +95,7 @@
 	font-weight: 400;
 	letter-spacing: 0.025rem;
 }
+
+.headline {
+	display: none
+}
