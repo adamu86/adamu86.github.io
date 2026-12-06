@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Button, Card, Chip, Dialog, Icon, Tabs } from 'm3-svelte';
+	import { Button, Card, Chip, Dialog, Icon, VariableTabs } from 'm3-svelte';
 	import iconMail from '@ktibow/iconset-material-symbols/mail-outline';
 	import iconCall from '@ktibow/iconset-material-symbols/call-outline';
 	import iconCode from '@ktibow/iconset-material-symbols/code';
@@ -51,8 +51,8 @@
 				'Projekt nadal rozwijam: przebudowuję narzędzie od podstaw w oparciu o Clean Architecture, a w przyszłości chcę dodać parę przydatnych funkcji. Zrzuty ekranu przedstawiają nową wersję aplikacji.'
 			],
 			images: [
-				{ src: 'images/srv1.png', alt: 'Panel zarządzania serwerami, widok 1' },
-				{ src: 'images/srv2.png', alt: 'Panel zarządzania serwerami, widok 2' }
+				{ src: 'images/srv1.png' },
+				{ src: 'images/srv2.png' }
 			],
 			tech: ['C#', '.NET', 'Blazor', 'SSH.NET', 'Entity Framework', 'PostgreSQL', 'Docker'],
 			repoNote: 'Kod w prywatnym repozytorium, dostępny na życzenie.'
@@ -67,8 +67,8 @@
 				'Wykraczając poza zakładany zakres pracy, stworzyłem też aplikację, która pokazuje działanie rekomendacji w praktyce.'
 			],
 			images: [
-				{ src: 'images/mgr1.png', alt: 'Aplikacja rekomendacyjna, widok 1' },
-				{ src: 'images/mgr2.png', alt: 'Aplikacja rekomendacyjna, widok 2' }
+				{ src: 'images/mgr1.png' },
+				{ src: 'images/mgr2.png' }
 			],
 			tech: ['Python', 'PyTorch', 'Pandas', 'Docker'],
 			repoUrl: 'https://github.com/adamu86/RecBole'
@@ -95,9 +95,9 @@
 				'Aplikacja mobilna na Androida do zarządzania stanem magazynowym, napisana w Javie podczas praktyk studenckich. Pozwalała wyszukiwać produkty po nazwie i kodzie EAN, rejestrować wydania towarów klientom oraz obsługiwać zwroty, również częściowe. Operacje były zapisywane w bazie danych, pracownik miał wgląd w ich historię, a połączenie z bazą można było skonfigurować w aplikacji.'
 			],
 			images: [
-				{ src: 'images/app1.jpg', alt: 'Aplikacja magazynowa, widok 1' },
-				{ src: 'images/app2.jpg', alt: 'Aplikacja magazynowa, widok 2' },
-				{ src: 'images/app3.jpg', alt: 'Aplikacja magazynowa, widok 3' }
+				{ src: 'images/app1.jpg' },
+				{ src: 'images/app2.jpg' },
+				{ src: 'images/app3.jpg' }
 			],
 			isMobileCrop: true,
 			tech: ['Java', 'Android SDK', 'Room', 'LiveData', 'JDBC', 'SQL Server'],
@@ -232,7 +232,7 @@
 					</div>
 
 					<div class="rounded-lg overflow-hidden">
-						<Tabs
+						<VariableTabs
 							bind:tab={activeProjectTab}
 							items={projects.map((p) => ({ name: p.tabName, value: p.id }))}
 						/>
@@ -251,12 +251,11 @@
 							{#each activeProject.images as img}
 								<button
 									type="button"
-									class="flex-1 min-w-0 cursor-zoom-in rounded-sm overflow-hidden border border-outline-variant bg-surface-container-low p-0 focus-visible:outline-2 focus-visible:outline-primary"
-									onclick={() => openPreview(img.src, img.alt)}
+									class="flex-1 min-w-0 cursor-zoom-in rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low p-0 focus-visible:outline-2 focus-visible:outline-primary"
+									onclick={() => openPreview(img.src, "")}
 								>
 									<img
 										src={img.src}
-										alt={img.alt}
 										class="w-full h-44 sm:h-52 object-cover {activeProject.isMobileCrop
 											? 'object-center'
 											: 'object-top'}"
