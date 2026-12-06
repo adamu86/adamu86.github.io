@@ -25,7 +25,6 @@
 	--color-on-tertiary: var(--m3c-on-tertiary);
 	--color-tertiary-container: var(--m3c-tertiary-container);
 	--color-on-tertiary-container: var(--m3c-on-tertiary-container);
-	--shadow-2: var(--m3-elevation-2);
 }
 
 @function --m3-density(--size) {
