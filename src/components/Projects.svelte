@@ -121,6 +121,7 @@
 				<div class="flex items-center justify-between">
 					{#if activeProject.repoUrl}
 						<Button
+							square
 							variant="outlined"
 							size="xs"
 							iconType="left"
@@ -167,5 +168,10 @@
 <style>
   .tabs-wrap > :global(.m3-container) {
     padding-inline: 0;
+  }
+  .tabs-wrap :global(input) {
+    position: fixed;
+    top: 50%;
+    left: 50%;
   }
 </style>
