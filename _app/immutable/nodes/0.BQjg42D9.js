@@ -1,0 +1,1 @@
+import"../chunks/Bq7nOp-a.js";import{y as a,z as n,A as s,B as l}from"../chunks/ChW-4gFX.js";const i=!0,p="always",u=Object.freeze(Object.defineProperty({__proto__:null,prerender:i,trailingSlash:p},Symbol.toStringTag,{value:"Module"}));function d(t,o){var e=a(),r=n(e);s(r,()=>o.children),l(t,e)}export{d as component,u as universal};
