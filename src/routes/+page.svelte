@@ -1,4 +1,4 @@
-<script lang="ts">
+﻿<script lang="ts">
 	import { Button, Icon } from 'm3-svelte';
 	import iconMail from '@ktibow/iconset-material-symbols/mail-outline';
 	import iconCall from '@ktibow/iconset-material-symbols/call-outline';
@@ -10,6 +10,8 @@
 	import Skills from '../components/Skills.svelte';
 	import Projects from '../components/Projects.svelte';
 	import Education from '../components/Education.svelte';
+	
+	
 	let isDark = $state(true);
 	function toggleTheme() {
 		isDark = !isDark;
@@ -29,9 +31,9 @@
 		</div>
 		<header class="grid gap-4 place-items-center text-center">
 			<img
-				src="images/profile.png"
-				alt="Adam Grzeszczuk"
-				class="w-40 h-40 sm:w-44 sm:h-44 rounded-full shadow-xl object-cover"
+			src="images/profile.png"
+			alt="Adam Grzeszczuk"
+			class="w-40 h-40 sm:w-44 sm:h-44 rounded-full shadow-xl object-cover"
 			/>
 			<h1 class="m3-font-headline-large text-on-surface">Adam Grzeszczuk</h1>
 			<nav id="contact" class="flex flex-wrap justify-center gap-4">
@@ -51,7 +53,7 @@
 					target="_blank"
 					rel="noopener noreferrer"
 				>
-					<Icon icon={iconOpenInNew} />
+					<span class="icon-[tabler--brand-linkedin] text-lg"></span>
 					LinkedIn
 				</Button>
 				<Button
@@ -62,7 +64,7 @@
 					target="_blank"
 					rel="noopener noreferrer"
 				>
-					<Icon icon={iconCode} />
+					<span class="icon-[tabler--brand-github] text-lg"></span>
 					GitHub
 				</Button>
 			</nav>

@@ -1,5 +1,7 @@
 @import 'tailwindcss';
 
+@plugin "@iconify/tailwind4";
+
 @theme inline {
 	--color-surface: var(--m3c-surface);
 	--color-surface-dim: var(--m3c-surface-dim);
@@ -98,4 +100,8 @@
 
 .headline {
 	display: none
+}
+
+[class^="icon"] {
+	@apply my-auto
 }
