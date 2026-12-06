@@ -166,7 +166,13 @@
 </div>
 
 <style>
-  .tabs-wrap > :global(.m3-container) {
-    padding-inline: 0;
-  }
+	.tabs-wrap > :global(.m3-container) {
+		padding-inline: 0;
+	}
+
+	.tabs-wrap :global(input) {
+		position: fixed;
+		top: 50%;
+		left: 50%;
+	}
 </style>
