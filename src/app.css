@@ -1,62 +1,98 @@
 @import 'tailwindcss';
 
-@custom-variant dark (&:where(.dark, .dark *));
-
-@plugin "@iconify/tailwind4";
-
-@theme {
-  --color-biscay: #1e3a76;
-  --color-kashmir-blue: #506f9b;
-  --color-bali-hai: #7d9cb5;
-  --color-pigeon-post: #a5c1d5;
-  --color-botticelli : #d8e6ee;
+@theme inline {
+	--color-surface: var(--m3c-surface);
+	--color-surface-dim: var(--m3c-surface-dim);
+	--color-surface-bright: var(--m3c-surface-bright);
+	--color-surface-container-lowest: var(--m3c-surface-container-lowest);
+	--color-surface-container-low: var(--m3c-surface-container-low);
+	--color-surface-container: var(--m3c-surface-container);
+	--color-surface-container-high: var(--m3c-surface-container-high);
+	--color-surface-container-highest: var(--m3c-surface-container-highest);
+	--color-on-surface: var(--m3c-on-surface);
+	--color-on-surface-variant: var(--m3c-on-surface-variant);
+	--color-outline: var(--m3c-outline);
+	--color-outline-variant: var(--m3c-outline-variant);
+	--color-primary: var(--m3c-primary);
+	--color-on-primary: var(--m3c-on-primary);
+	--color-primary-container: var(--m3c-primary-container);
+	--color-on-primary-container: var(--m3c-on-primary-container);
+	--color-secondary: var(--m3c-secondary);
+	--color-on-secondary: var(--m3c-on-secondary);
+	--color-secondary-container: var(--m3c-secondary-container);
+	--color-on-secondary-container: var(--m3c-on-secondary-container);
+	--color-tertiary: var(--m3c-tertiary);
+	--color-on-tertiary: var(--m3c-on-tertiary);
+	--color-tertiary-container: var(--m3c-tertiary-container);
+	--color-on-tertiary-container: var(--m3c-on-tertiary-container);
+	--shadow-2: var(--m3-elevation-2);
 }
 
-@font-face {
-  font-family: Quicksand;
-  src: url('/fonts/Quicksand-Regular.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
+@function --m3-density(--size) {
+	result: var(--size);
 }
 
-html {
-    font-family: Quicksand, sans-serif;
-    @apply
-    text-slate-300
-    bg-slate-800
+:root {
+	color-scheme: light dark;
+	--m3v-source: #506f9b;
+	font-family: var(--m3-font, 'Google Sans Flex Variable', sans-serif);
+	background-color: var(--m3c-surface);
+	color: var(--m3c-on-surface);
 }
 
-.section {
-  @apply
-  flex flex-col bg-black/12.5 overflow-hidden rounded-md border-1 border-black/25
+:root[data-theme='light'] {
+	color-scheme: light;
 }
 
-.section-header {
-  @apply
-  tracking-wide bg-black/12.5 font-bold mb-0 px-4 py-3 text-2xl w-fit rounded-br-md relative border-b-1 border-r-1 border-black/25
+:root[data-theme='dark'] {
+	color-scheme: dark;
 }
 
-.section-body {
-  @apply
-  mx-6 my-5.5 text-lg
+.m3-font-headline-large {
+	font-size: 2rem;
+	line-height: 2.5rem;
+	font-weight: 400;
+	letter-spacing: 0;
 }
 
-.section-header::before {
-  @apply
-  absolute top-0 h-full content-[""]
+.m3-font-title-large {
+	font-size: 1.375rem;
+	line-height: 1.75rem;
+	font-weight: 400;
+	letter-spacing: 0;
 }
 
-a {
-  @apply
-  hover:underline underline-offset-6
+.m3-font-title-medium {
+	font-size: 1rem;
+	line-height: 1.5rem;
+	font-weight: 500;
+	letter-spacing: 0.009375rem;
 }
 
-[class^="icon"] {
-  @apply
-  my-auto
+.m3-font-label-large {
+	font-size: 0.875rem;
+	line-height: 1.25rem;
+	font-weight: 500;
+	letter-spacing: 0.00625rem;
 }
 
-.chip {
-  @apply
-  rounded-sm bg-slate-500/15 px-3 py-1
+.m3-font-body-large {
+	font-size: 1rem;
+	line-height: 1.5rem;
+	font-weight: 400;
+	letter-spacing: 0.03125rem;
+}
+
+.m3-font-body-medium {
+	font-size: 0.875rem;
+	line-height: 1.25rem;
+	font-weight: 400;
+	letter-spacing: 0.015625rem;
+}
+
+.m3-font-body-small {
+	font-size: 0.75rem;
+	line-height: 1rem;
+	font-weight: 400;
+	letter-spacing: 0.025rem;
 }
